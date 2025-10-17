@@ -1,0 +1,41 @@
+
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>gestion employés</title>
+    <link rel="stylesheet" href="{% static 'employe/css/style.css' %}">
+</head>
+<body>
+    
+    <div class="employezone">
+        <h1 class="title">gestion des employés de FILTISAC</h1>
+        {% block content %}
+            
+        <div class="employecontainer">
+           
+            {% block employe_item%}
+            <div class="employeitem">
+                <div class="employeinfos">
+                    <h2 class="employename"></h2>
+                    <h3 class="employemail"></h3>
+                    <div class="postesalary">
+                        <p class="employeposte"></p>
+                        <p class="employesalary"></p>
+                    </div>
+                </div>
+                <div class="employeactions">
+                    <button class="editbtn"></button>
+                    <button class="deletebtn"></button>
+                </div>
+            </div>
+            {% endblock %}
+        </div>
+        {% endblock %}
+    </div>
+            
+</body>
+</html>

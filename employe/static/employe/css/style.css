@@ -1,0 +1,174 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif, Helvetica, sans-serif;
+}
+
+body{
+    background-color: rgb(252, 252, 252);
+    color: white;
+}
+
+.employezone{
+    width: 70%;
+    height: auto;
+    border: 2px solid white;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: rgb(4, 145, 109);
+    margin-inline: auto;
+    margin-top: 5rem;
+}
+
+.title{
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 2rem;
+    font-weight: bold;
+    color: white;
+    text-transform: uppercase;
+    margin-block:0.5rem 2rem;
+}
+
+.addcontainer{
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.addemploye{
+    height: 2.5rem;
+    width: 20rem;
+    font-size: 1rem;
+    font-weight: 500;
+    border-radius: 0.5rem;
+    border: none;
+    padding: 0.2rem 0.5rem;
+    cursor: pointer;
+    background-color: white;
+    color: rgb(4, 145, 109);
+    transition: all 0.3s ease-in-out;
+    margin-block: 1rem;
+    text-transform: uppercase;
+}
+
+.formulaire{
+    width: 60%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-bottom: 1rem;
+    margin-inline: auto;
+    padding: 2rem;
+    background-color: rgba(255, 255, 255, 0.26);
+    border-radius: 0.5rem;
+}
+
+.formulaire input,.formulaire button{
+    height: 2rem;
+    width: 85%;
+    margin-inline: auto;
+    font-size: 0.8rem;
+    font-weight: 500;
+    border-radius: 0.5rem;
+    border: 1px solid rgb(4, 145, 109);
+    padding: 0.2rem 0.5rem;
+}
+
+.formulaire .registerbtn,.formulaire .supprimebtn{
+    background-color: rgb(4, 145, 109);
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+    height: 2.5rem;
+}
+
+.formulaire .comfirmdelete{
+    text-align: center ;
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: rgb(247, 244, 244);
+    margin-bottom: 1rem;
+}
+.supprimebtn{
+    background-color: rgb(126, 4, 4) !important;
+}
+.employecontainer{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5px;
+}
+
+.employeitem{
+    width: 100%;
+    height: auto;
+    padding: 10px;
+    border-radius: 5px;
+    background-color: rgb(255, 255, 255);
+    color: rgb(4, 145, 109);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-block: 0.3rem;
+}
+
+.employeinfos{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.employename{
+    font-size: 1.3rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: rgb(4, 145, 109);
+}
+
+
+
+
+
+.postesalary{
+    display: flex;
+    flex-direction: row;
+    gap: 0.5rem;
+    margin-top: 0.5rem;
+
+}
+
+.postesalary p{
+    height: 2rem;
+    width: auto;
+    font-size: 1rem;
+    font-weight: 500;
+    border-radius: 0.5rem;
+    border: 1px solid rgb(4, 145, 109);
+    padding: 0.2rem 0.5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.employeactions button{
+    height: 2rem;
+    width: auto;
+    font-size: 1rem;
+    font-weight: 500;
+    border-radius: 0.5rem;
+    border: none;
+    padding: 0.2rem 0.5rem;
+    cursor: pointer;
+    background-color: rgb(4, 145, 109);
+    color: white;
+    transition: all 0.3s ease-in-out;
+}

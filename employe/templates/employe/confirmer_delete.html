@@ -1,0 +1,9 @@
+{% extends "employe/base.html" %} 
+
+{% block content %}
+<form method="POST" class="formulaire">
+    <p class="confirmdelete" text-align="center">Êtes-vous sûr de vouloir supprimer l'employé {{ employe.nom }} ?</p>
+    {% csrf_token %}
+    <button type="submit" class="supprimebtn" >Oui,Supprimer</button>
+</form>
+{% endblock %}

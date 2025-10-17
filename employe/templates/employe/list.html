@@ -1,0 +1,25 @@
+{% extends "employe/base.html" %} 
+
+{% block content %}
+<div class="addcontainer">
+    <a href="{% url 'ajouter_employe'%}"><button class="addemploye">ajouter un employé</button></a>
+</div>
+<div class="employecontainer">
+    {% for employe in employes %}
+    <div class="employeitem">
+        <div class="employeinfos">
+            <h2 class="employename">{{ employe.nom }}</h2>
+            <h3 class="employemail">{{ employe.email }}</h3>
+            <div class="postesalary">
+                <p class="employeposte">{{ employe.poste }}</p>
+                <p class="employesalary">{{ employe.salaire }} FCFA</p>
+            </div>
+        </div>
+        <div class="employeactions">
+           <a href="{% url 'modifier_employe' employe.id %}"><button class="editbtn">modifier</button></a>
+           <a href="{% url 'supprimer_employe' employe.id %}"><button class="deletebtnbtn">supprimer</button></a>
+            
+        </div>
+    </div>
+    {% endfor %}
+{% endblock %}
